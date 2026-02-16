@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>麻将计分器 - 结算结果</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./results.js"></script>
+    <style>
+      /* 结果页：手机友好大卡片 */
+      .result-list {
+        display: grid;
+        gap: 12px;
+      }
+      .result-item {
+        padding: 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .result-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .result-name {
+        font-size: 18px;
+        font-weight: 800;
+      }
+      .result-tags {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+      .tag {
+        font-size: 12px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        opacity: 0.9;
+      }
+      .tag.dealer {
+        border-color: rgba(96, 165, 250, 0.6);
+      }
+      .tag.winner {
+        border-color: rgba(52, 211, 153, 0.6);
+      }
+      .result-amount {
+        margin-top: 10px;
+        font-size: 28px;
+        font-weight: 900;
+        letter-spacing: 0.3px;
+      }
+      .amount-pos { color: rgba(52, 211, 153, 0.95); }
+      .amount-neg { color: rgba(248, 113, 113, 0.95); }
+      .amount-zero { color: rgba(231, 238, 252, 0.75); }
+
+      .small-note {
+        margin-top: 10px;
+        font-size: 12px;
+        opacity: 0.7;
+      }
+
+      .actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .actions .btn {
+        flex: 1;
+        height: 52px;
+        font-size: 16px;
+        font-weight: 800;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="header">
+        <h1>结算结果</h1>
+        <p class="sub">只读展示：四位玩家本局输赢金额</p>
+      </header>
+
+      <main class="card">
+        <div class="card-header">
+          <h2>本局输赢</h2>
+          <div class="hint" id="hint" style="display:none;"></div>
+        </div>
+
+        <div id="results" class="result-list"></div>
+
+        <div class="small-note" id="note">
+          说明：这里展示的是每位玩家的结算金额（正=赢，负=输）。若你还没写结算算法，将默认显示 0。
+        </div>
+
+        <div class="actions">
+          <button id="btn-back" class="btn btn-ghost" type="button">返回上一步</button>
+          <button id="btn-restart" class="btn" type="button">重新开始</button>
+        </div>
+      </main>
+
+      <footer class="footer"></footer>
+    </div>
+
+    
+  </body>
+</html>

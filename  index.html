@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>麻将计分器 - by bzin</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js"></script>
+
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="header">
+        <h1>麻将计分器_bzin</h1>
+      </header>
+
+      <main class="card">
+        <div class="card-header">
+          <h2>玩家设置</h2>
+          <div class="hint" id="hint"></div>
+        </div>
+
+        <!-- ✅ 4个玩家姓名输入 + 每个一个确认按钮 -->
+        <section class="name-panel">
+          <div class="name-row">
+            <label>玩家1姓名</label>
+            <input id="name-0" type="text" placeholder="输入玩家1姓名" />
+            <button class="btn" type="button" data-save="0">确认</button>
+            <span class="save-msg" id="saved-0"></span>
+          </div>
+
+          <div class="name-row">
+            <label>玩家2姓名</label>
+            <input id="name-1" type="text" placeholder="输入玩家2姓名" />
+            <button class="btn" type="button" data-save="1">确认</button>
+            <span class="save-msg" id="saved-1"></span>
+          </div>
+
+          <div class="name-row">
+            <label>玩家3姓名</label>
+            <input id="name-2" type="text" placeholder="输入玩家3姓名" />
+            <button class="btn" type="button" data-save="2">确认</button>
+            <span class="save-msg" id="saved-2"></span>
+          </div>
+
+          <div class="name-row">
+            <label>玩家4姓名</label>
+            <input id="name-3" type="text" placeholder="输入玩家4姓名" />
+            <button class="btn" type="button" data-save="3">确认</button>
+            <span class="save-msg" id="saved-3"></span>
+          </div>
+        </section>
+
+        <!-- ✅ players 区域保留（后续庄家/分数显示用） -->
+        <div id="players" class="players"></div>
+      </main>
+
+      <footer class="footer"></footer>
+    </div>
+
+  </body>
+</html>

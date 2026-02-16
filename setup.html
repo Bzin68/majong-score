@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>麻将计分器 - 本把信息</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="header">
+        <h1>本把信息</h1>
+        <p class="sub">选择庄家、胡牌者，并输入每位玩家的蛋数（自动保存）。</p>
+      </header>
+
+      <main class="card">
+        <div class="card-header">
+          <h2>本把设置</h2>
+          <div class="hint" id="hint"></div>
+        </div>
+
+        <div id="players" class="players"></div>
+
+        <div class="actions" style="margin-top: 14px;">
+          <button id="btn-restart" class="btn btn-ghost" type="button">重新开始</button>
+          <button id="btn-next" class="btn" type="button" disabled>进入结算（下一步）</button>
+        </div>
+      </main>
+
+      <footer class="footer"></footer>
+    </div>
+
+    <script src="./setup.js"></script>
+  </body>
+</html>

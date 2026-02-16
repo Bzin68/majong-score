@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>麻将计分器 - 摸宝/对宝/点炮</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="header">
+        <h1>摸宝 / 对宝 / 点炮</h1>
+        <p class="sub">请选择本局胡牌方式（点炮会要求选择点炮者与包牌）。</p>
+      </header>
+
+      <main class="card">
+        <div class="card-header">
+          <h2>胡牌方式</h2>
+        </div>
+
+        <!-- 第一行：三选一 -->
+        <section class="panel">
+          <div class="big-row" id="mode-row">
+            <button class="btn big-btn" type="button" data-mode="摸宝">摸宝</button>
+            <button class="btn big-btn" type="button" data-mode="对宝">对宝</button>
+            <button class="btn big-btn" type="button" data-mode="点炮">点炮</button>
+          </div>
+        </section>
+
+        <!-- 第二行：只有点炮才出现（除庄家外三人） -->
+        <section class="panel" id="pao-panel" style="margin-top:14px; display:none;">
+          <h3 class="panel-title">选择点炮者</h3>
+          <div class="big-row" id="pao-row"></div>
+        </section>
+
+        <!-- 第三行：选完点炮者才出现（包/不包） -->
+        <section class="panel" id="bao-panel" style="margin-top:14px; display:none;">
+          <h3 class="panel-title">包牌？</h3>
+          <div class="big-row" id="bao-row">
+            <button class="btn big-btn" type="button" data-bao="包">包</button>
+            <button class="btn big-btn" type="button" data-bao="不包">不包</button>
+          </div>
+        </section>
+
+        <div class="actions" style="margin-top: 14px;">
+          <button id="btn-back" class="btn btn-ghost" type="button">返回上一页</button>
+          <button id="btn-next" class="btn" type="button" disabled>结算</button>
+        </div>
+      </main>
+
+      <footer class="footer"></footer>
+    </div>
+
+    <script src="./baopao.js"></script>
+  </body>
+</html>
